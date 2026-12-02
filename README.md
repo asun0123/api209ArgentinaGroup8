@@ -3,7 +3,7 @@
 Code and data behind Group 8's policy memo for Argentinos por la Educación
 (AxE). API-209 / DEV-401 final exercise, Option 1 (Argentina), December 2026.
 
-Team: Chenglin Gao, Chenglin Gong, Fuzhi Huang, Qianyi Sun, Kelly Xu, Yuwen Zhao.
+Team: Qingyang Gao, Chenglin Gong, Fuzhi Huang, Qianyi Sun, Kelly Xu, Yuwen Zhao.
 
 The memo asks three questions:
 
