@@ -1,0 +1,21 @@
+STABILITY SELECTION: 200 stratified draws, full model (M5), OLS+HC1
+variable                  med b   %sig   sign      med b   %sig   sign
+                          ----- n=1,000 -----      ----- n=5,000 -----
+Female                   -16.25    96%   100%     -16.75   100%   100%
+Daily hours                9.66    96%   100%       9.59   100%   100%
+Private school            17.09    83%   100%      16.83   100%   100%
+SES index                  1.60    76%   100%       1.56   100%   100%
+Overage                  -16.44    26%    90%     -13.77    73%   100%
+Has child                -17.13    28%    87%     -15.92    68%    99%
+Lack of materials         -2.55    14%    76%      -2.37    45%    98%
+Teacher absenteeism       -2.99    15%    82%      -2.46    42%    95%
+Class suspensions          1.88    10%    70%       2.29    32%    92%
+Repeated grade            -4.86    10%    66%      -7.49    28%    93%
+Student conflicts         -1.94    12%    75%      -1.77    22%    93%
+Urban                      3.64     9%    74%       3.91    19%    86%
+Training deficit           0.98     6%    64%       1.12    14%    80%
+Teacher-student ties       1.62     5%    64%       1.45    11%    80%
+School-family ties        -0.53     4%    57%      -0.75     8%    64%
+Teacher lateness           1.41     4%    68%       0.88     8%    72%
+Infrastructure             0.51     7%    56%       0.23     4%    55%
+Migrant                    0.10     6%    51%      -0.67     4%    58%
