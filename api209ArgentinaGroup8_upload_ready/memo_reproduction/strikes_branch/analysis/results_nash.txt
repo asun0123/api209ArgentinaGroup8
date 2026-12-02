@@ -1,0 +1,36 @@
+NASH BARGAINING MODEL — province-level estimates (n=24)
+
+outcome: teacher absenteeism moderate/grave (dp32f>=3)
+   const  b= -0.485  se=0.011  p=0
+   gap    b= -0.255  se=0.054  p=2.52e-06
+   prem   b= -0.326  se=0.043  p=1.97e-14
+   pseudo-R2 (corr^2 fitted,actual) = 0.013
+   joint H0 gap=prem=0: chi2=59.35 p=1.3e-13
+
+outcome: class suspensions any problem (dp32h>=2)
+   const  b= -0.658  se=0.017  p=0
+   gap    b= -2.459  se=0.075  p=1.43e-237
+   prem   b= -0.415  se=0.067  p=4.9e-10
+   pseudo-R2 (corr^2 fitted,actual) = 0.166
+   joint H0 gap=prem=0: chi2=1087.90 p=5.83e-237
+
+AME of real-wage erosion on P(absenteeism mod/grave): -0.059 per 100% erosion -> -0.006 per 10pp erosion
+
+COUNTERFACTUAL restore 2023 real wage in every province:
+  mean P(absenteeism moderate/grave): 0.370 -> 0.382  (--1.2 pp)
+  five largest-erosion provinces:
+    San Luis               gap=0.42  0.353 -> 0.378
+    Santiago del Estero    gap=0.31  0.375 -> 0.394
+    Jujuy                  gap=0.28  0.380 -> 0.397
+    Catamarca              gap=0.26  0.385 -> 0.400
+    Salta                  gap=0.24  0.353 -> 0.367
+
+STRUCTURAL COMPARATIVE STATICS  P(strike) = L((theta*gap - c)/s)
+  strike cost c:      0.05   0.10   0.20   (share of daily wage)
+  gap=0.0            0.450  0.401  0.310
+  gap=0.1            0.550  0.500  0.401
+  gap=0.2            0.646  0.599  0.500
+  gap=0.3            0.731  0.690  0.599
+  -> strike propensity rises with wage erosion, falls with the
+     cost of striking (presentismo bonuses raise c: the Mendoza
+     item aula cut absence ~19%->5%, consistent with a c shift).

@@ -1,0 +1,769 @@
+province,year,episodes,days
+Buenos Aires,1983,2,2
+Catamarca,1983,1,9
+Chaco,1983,0,0
+Chubut,1983,0,0
+Ciudad BsAs,1983,0,0
+Cordoba,1983,1,1
+Corrientes,1983,0,0
+Entre Rios,1983,3,6
+Formosa,1983,0,0
+Jujuy,1983,4,12
+La Pampa,1983,2,9
+La Rioja,1983,0,0
+Mendoza,1983,0,0
+Misiones,1983,2,7
+Neuquen,1983,2,4
+Rio Negro,1983,4,45
+Salta,1983,1,4
+San Juan,1983,2,5
+San Luis,1983,1,7
+Santa Cruz,1983,2,4
+Santa Fe,1983,3,19
+Sgo del Estero,1983,2,2
+T. del Fuego,1983,0,0
+Tucuman,1983,3,4
+Buenos Aires,1984,1,0.25
+Catamarca,1984,1,2
+Chaco,1984,2,5
+Chubut,1984,0,0
+Ciudad BsAs,1984,0,0
+Cordoba,1984,0,0
+Corrientes,1984,0,0
+Entre Rios,1984,0,0
+Formosa,1984,0,0
+Jujuy,1984,0,0
+La Pampa,1984,0,0
+La Rioja,1984,1,1
+Mendoza,1984,0,0
+Misiones,1984,0,0
+Neuquen,1984,0,0
+Rio Negro,1984,0,0
+Salta,1984,1,4
+San Juan,1984,1,1.75
+San Luis,1984,0,0
+Santa Cruz,1984,1,2
+Santa Fe,1984,3,10
+Sgo del Estero,1984,1,1
+T. del Fuego,1984,0,0
+Tucuman,1984,1,9
+Buenos Aires,1985,1,1
+Catamarca,1985,1,10
+Chaco,1985,0,0
+Chubut,1985,1,2
+Ciudad BsAs,1985,0,0
+Cordoba,1985,1,1
+Corrientes,1985,0,0
+Entre Rios,1985,0,0
+Formosa,1985,0,0
+Jujuy,1985,0,0
+La Pampa,1985,0,0
+La Rioja,1985,2,8
+Mendoza,1985,0,0
+Misiones,1985,0,0
+Neuquen,1985,0,0
+Rio Negro,1985,0,0
+Salta,1985,0,0
+San Juan,1985,1,12
+San Luis,1985,1,12
+Santa Cruz,1985,3,6
+Santa Fe,1985,1,1.75
+Sgo del Estero,1985,0,0
+T. del Fuego,1985,0,0
+Tucuman,1985,6,63
+Buenos Aires,1986,1,2
+Catamarca,1986,2,8
+Chaco,1986,3,18
+Chubut,1986,3,29
+Ciudad BsAs,1986,0,0
+Cordoba,1986,2,11
+Corrientes,1986,1,5
+Entre Rios,1986,0,0
+Formosa,1986,1,2
+Jujuy,1986,2,15
+La Pampa,1986,0,0
+La Rioja,1986,4,15
+Mendoza,1986,3,35
+Misiones,1986,0,0
+Neuquen,1986,1,5
+Rio Negro,1986,2,4
+Salta,1986,2,5
+San Juan,1986,2,4.5
+San Luis,1986,1,3
+Santa Cruz,1986,2,5
+Santa Fe,1986,6,25
+Sgo del Estero,1986,3,13
+T. del Fuego,1986,0,0
+Tucuman,1986,5,29
+Buenos Aires,1987,1,1
+Catamarca,1987,0,0
+Chaco,1987,4,17
+Chubut,1987,3,14.125
+Ciudad BsAs,1987,0,0
+Cordoba,1987,1,6
+Corrientes,1987,2,7
+Entre Rios,1987,0,0
+Formosa,1987,0,0
+Jujuy,1987,0,0
+La Pampa,1987,0,0
+La Rioja,1987,2,20
+Mendoza,1987,4,33
+Misiones,1987,0,0
+Neuquen,1987,2,10
+Rio Negro,1987,2,19
+Salta,1987,3,14
+San Juan,1987,2,4
+San Luis,1987,1,3
+Santa Cruz,1987,1,2
+Santa Fe,1987,4,11
+Sgo del Estero,1987,2,11
+T. del Fuego,1987,0,0
+Tucuman,1987,7,54
+Buenos Aires,1988,3,8
+Catamarca,1988,1,1
+Chaco,1988,2,5
+Chubut,1988,3,17
+Ciudad BsAs,1988,0,0
+Cordoba,1988,0,0
+Corrientes,1988,0,0
+Entre Rios,1988,0,0
+Formosa,1988,0,0
+Jujuy,1988,4,27
+La Pampa,1988,0,0
+La Rioja,1988,6,62.875
+Mendoza,1988,0,0
+Misiones,1988,0,0
+Neuquen,1988,0,0
+Rio Negro,1988,1,5
+Salta,1988,3,29
+San Juan,1988,0,0
+San Luis,1988,1,3
+Santa Cruz,1988,0,0
+Santa Fe,1988,3,39
+Sgo del Estero,1988,1,2
+T. del Fuego,1988,0,0
+Tucuman,1988,5,19.5
+Buenos Aires,1989,5,21
+Catamarca,1989,2,15
+Chaco,1989,3,31
+Chubut,1989,1,3
+Ciudad BsAs,1989,0,0
+Cordoba,1989,3,8
+Corrientes,1989,0,0
+Entre Rios,1989,1,2
+Formosa,1989,0,0
+Jujuy,1989,3,31
+La Pampa,1989,0,0
+La Rioja,1989,1,0.5
+Mendoza,1989,2,4
+Misiones,1989,0,0
+Neuquen,1989,0,0
+Rio Negro,1989,0,0
+Salta,1989,6,62
+San Juan,1989,3,14
+San Luis,1989,1,3
+Santa Cruz,1989,1,30
+Santa Fe,1989,7,74
+Sgo del Estero,1989,2,9.375
+T. del Fuego,1989,0,0
+Tucuman,1989,5,53
+Buenos Aires,1990,2,3
+Catamarca,1990,1,2
+Chaco,1990,1,12
+Chubut,1990,2,17
+Ciudad BsAs,1990,0,0
+Cordoba,1990,3,4
+Corrientes,1990,0,0
+Entre Rios,1990,0,0
+Formosa,1990,0,0
+Jujuy,1990,2,18
+La Pampa,1990,0,0
+La Rioja,1990,1,3
+Mendoza,1990,0,0
+Misiones,1990,0,0
+Neuquen,1990,0,0
+Rio Negro,1990,1,2
+Salta,1990,4,49
+San Juan,1990,2,5
+San Luis,1990,0,0
+Santa Cruz,1990,1,0.5
+Santa Fe,1990,5,46
+Sgo del Estero,1990,2,12
+T. del Fuego,1990,1,4
+Tucuman,1990,4,41
+Buenos Aires,1991,8,35.25
+Catamarca,1991,0,0
+Chaco,1991,2,5
+Chubut,1991,0,0
+Ciudad BsAs,1991,3,7
+Cordoba,1991,2,2
+Corrientes,1991,2,3.5
+Entre Rios,1991,0,0
+Formosa,1991,0,0
+Jujuy,1991,2,4
+La Pampa,1991,0,0
+La Rioja,1991,2,3
+Mendoza,1991,0,0
+Misiones,1991,2,3
+Neuquen,1991,1,2
+Rio Negro,1991,1,1
+Salta,1991,3,9
+San Juan,1991,0,0
+San Luis,1991,2,5
+Santa Cruz,1991,2,3
+Santa Fe,1991,3,6
+Sgo del Estero,1991,0,0
+T. del Fuego,1991,1,2
+Tucuman,1991,2,4
+Buenos Aires,1992,2,6
+Catamarca,1992,2,3
+Chaco,1992,1,3
+Chubut,1992,0,0
+Ciudad BsAs,1992,2,6
+Cordoba,1992,2,3
+Corrientes,1992,0,0
+Entre Rios,1992,2,8
+Formosa,1992,0,0
+Jujuy,1992,1,3
+La Pampa,1992,0,0
+La Rioja,1992,2,6
+Mendoza,1992,1,2
+Misiones,1992,1,2
+Neuquen,1992,2,5
+Rio Negro,1992,0,0
+Salta,1992,1,2
+San Juan,1992,1,2
+San Luis,1992,0,0
+Santa Cruz,1992,1,1
+Santa Fe,1992,2,4
+Sgo del Estero,1992,2,15
+T. del Fuego,1992,0,0
+Tucuman,1992,0,0
+Buenos Aires,1993,0,0
+Catamarca,1993,3,14
+Chaco,1993,3,35
+Chubut,1993,1,1.75
+Ciudad BsAs,1993,3,9
+Cordoba,1993,3,11
+Corrientes,1993,0,0
+Entre Rios,1993,0,0
+Formosa,1993,0,0
+Jujuy,1993,0,0
+La Pampa,1993,0,0
+La Rioja,1993,4,52
+Mendoza,1993,0,0
+Misiones,1993,0,0
+Neuquen,1993,0,0
+Rio Negro,1993,2,18
+Salta,1993,0,0
+San Juan,1993,0,0
+San Luis,1993,1,5
+Santa Cruz,1993,0,0
+Santa Fe,1993,0,0
+Sgo del Estero,1993,4,83
+T. del Fuego,1993,0,0
+Tucuman,1993,0,0
+Buenos Aires,1994,3,3.25
+Catamarca,1994,2,7
+Chaco,1994,2,6
+Chubut,1994,0,0
+Ciudad BsAs,1994,0,0
+Cordoba,1994,3,7
+Corrientes,1994,0,0
+Entre Rios,1994,1,1
+Formosa,1994,0,0
+Jujuy,1994,1,4
+La Pampa,1994,0,0
+La Rioja,1994,2,7
+Mendoza,1994,0,0
+Misiones,1994,0,0
+Neuquen,1994,0,0
+Rio Negro,1994,2,5
+Salta,1994,3,42
+San Juan,1994,0,0
+San Luis,1994,0,0
+Santa Cruz,1994,0,0
+Santa Fe,1994,0,0
+Sgo del Estero,1994,2,5
+T. del Fuego,1994,0,0
+Tucuman,1994,0,0
+Buenos Aires,1995,0,0
+Catamarca,1995,3,10
+Chaco,1995,4,11
+Chubut,1995,1,1
+Ciudad BsAs,1995,0,0
+Cordoba,1995,5,41
+Corrientes,1995,0,0
+Entre Rios,1995,1,4
+Formosa,1995,0,0
+Jujuy,1995,4,15
+La Pampa,1995,0,0
+La Rioja,1995,5,27
+Mendoza,1995,0,0
+Misiones,1995,3,10
+Neuquen,1995,1,2
+Rio Negro,1995,9,88
+Salta,1995,3,14
+San Juan,1995,5,19
+San Luis,1995,0,0
+Santa Cruz,1995,0,0
+Santa Fe,1995,0,0
+Sgo del Estero,1995,3,8
+T. del Fuego,1995,0,0
+Tucuman,1995,4,11
+Buenos Aires,1996,3,4
+Catamarca,1996,2,20
+Chaco,1996,1,2
+Chubut,1996,0,0
+Ciudad BsAs,1996,0,0
+Cordoba,1996,2,2
+Corrientes,1996,0,0
+Entre Rios,1996,0,0
+Formosa,1996,0,0
+Jujuy,1996,2,5
+La Pampa,1996,0,0
+La Rioja,1996,0,0
+Mendoza,1996,0,0
+Misiones,1996,0,0
+Neuquen,1996,3,8
+Rio Negro,1996,3,7
+Salta,1996,1,1
+San Juan,1996,0,0
+San Luis,1996,0,0
+Santa Cruz,1996,0,0
+Santa Fe,1996,0,0
+Sgo del Estero,1996,0,0
+T. del Fuego,1996,1,2
+Tucuman,1996,4,9
+Buenos Aires,1997,1,1
+Catamarca,1997,1,1
+Chaco,1997,0,0
+Chubut,1997,0,0
+Ciudad BsAs,1997,0,0
+Cordoba,1997,0,0
+Corrientes,1997,0,0
+Entre Rios,1997,0,0
+Formosa,1997,0,0
+Jujuy,1997,0,0
+La Pampa,1997,0,0
+La Rioja,1997,0,0
+Mendoza,1997,1,1
+Misiones,1997,0,0
+Neuquen,1997,3,36
+Rio Negro,1997,2,6
+Salta,1997,1,1
+San Juan,1997,3,6
+San Luis,1997,0,0
+Santa Cruz,1997,0,0
+Santa Fe,1997,0,0
+Sgo del Estero,1997,0,0
+T. del Fuego,1997,0,0
+Tucuman,1997,1,2
+Buenos Aires,1998,0,0
+Catamarca,1998,3,6
+Chaco,1998,0,0
+Chubut,1998,0,0
+Ciudad BsAs,1998,2,2
+Cordoba,1998,0,0
+Corrientes,1998,0,0
+Entre Rios,1998,0,0
+Formosa,1998,0,0
+Jujuy,1998,5,23
+La Pampa,1998,0,0
+La Rioja,1998,1,1
+Mendoza,1998,0,0
+Misiones,1998,0,0
+Neuquen,1998,3,5
+Rio Negro,1998,5,10
+Salta,1998,0,0
+San Juan,1998,0,0
+San Luis,1998,0,0
+Santa Cruz,1998,0,0
+Santa Fe,1998,0,0
+Sgo del Estero,1998,0,0
+T. del Fuego,1998,0,0
+Tucuman,1998,4,11
+Buenos Aires,1999,1,1
+Catamarca,1999,4,13
+Chaco,1999,1,1
+Chubut,1999,0,0
+Ciudad BsAs,1999,1,1
+Cordoba,1999,0,0
+Corrientes,1999,6,69
+Entre Rios,1999,1,3
+Formosa,1999,1,1
+Jujuy,1999,2,3
+La Pampa,1999,1,1
+La Rioja,1999,3,9
+Mendoza,1999,0,0
+Misiones,1999,0,0
+Neuquen,1999,4,20
+Rio Negro,1999,3,4
+Salta,1999,0,0
+San Juan,1999,1,1
+San Luis,1999,2,2
+Santa Cruz,1999,0,0
+Santa Fe,1999,0,0
+Sgo del Estero,1999,0,0
+T. del Fuego,1999,2,8
+Tucuman,1999,3,24
+Buenos Aires,2000,2,2
+Catamarca,2000,5,18
+Chaco,2000,0,0
+Chubut,2000,0,0
+Ciudad BsAs,2000,0,0
+Cordoba,2000,0,0
+Corrientes,2000,0,0
+Entre Rios,2000,1,0.75
+Formosa,2000,1,2
+Jujuy,2000,7,36
+La Pampa,2000,0,0
+La Rioja,2000,2,2.25
+Mendoza,2000,0,0
+Misiones,2000,3,3.75
+Neuquen,2000,3,4
+Rio Negro,2000,1,1
+Salta,2000,0,0
+San Juan,2000,2,11
+San Luis,2000,0,0
+Santa Cruz,2000,0,0
+Santa Fe,2000,3,2
+Sgo del Estero,2000,2,5
+T. del Fuego,2000,2,35
+Tucuman,2000,2,3
+Buenos Aires,2001,2,16
+Catamarca,2001,5,11
+Chaco,2001,2,7
+Chubut,2001,1,4
+Ciudad BsAs,2001,1,1
+Cordoba,2001,0,0
+Corrientes,2001,0,0
+Entre Rios,2001,5,21.75
+Formosa,2001,2,3
+Jujuy,2001,7,54
+La Pampa,2001,0,0
+La Rioja,2001,6,16.5
+Mendoza,2001,0,0
+Misiones,2001,2,3
+Neuquen,2001,7,12.25
+Rio Negro,2001,6,8
+Salta,2001,0,0
+San Juan,2001,4,41
+San Luis,2001,0,0
+Santa Cruz,2001,0,0
+Santa Fe,2001,0,0
+Sgo del Estero,2001,7,21
+T. del Fuego,2001,0,0
+Tucuman,2001,3,2.5
+Buenos Aires,2002,2,3
+Catamarca,2002,1,3
+Chaco,2002,0,0
+Chubut,2002,5,22
+Ciudad BsAs,2002,0,0
+Cordoba,2002,3,6
+Corrientes,2002,2,4
+Entre Rios,2002,7,60
+Formosa,2002,3,5
+Jujuy,2002,8,38
+La Pampa,2002,0,0
+La Rioja,2002,3,10
+Mendoza,2002,0,0
+Misiones,2002,5,10
+Neuquen,2002,1,3
+Rio Negro,2002,3,80
+Salta,2002,0,0
+San Juan,2002,8,88
+San Luis,2002,0,0
+Santa Cruz,2002,2,7
+Santa Fe,2002,1,1
+Sgo del Estero,2002,9,26
+T. del Fuego,2002,0,0
+Tucuman,2002,5,23
+Buenos Aires,2003,6,9
+Catamarca,2003,2,6
+Chaco,2003,2,4
+Chubut,2003,1,2
+Ciudad BsAs,2003,1,1
+Cordoba,2003,6,10
+Corrientes,2003,1,3
+Entre Rios,2003,5,64
+Formosa,2003,0,0
+Jujuy,2003,3,5
+La Pampa,2003,0,0
+La Rioja,2003,3,5
+Mendoza,2003,1,2
+Misiones,2003,2,2
+Neuquen,2003,3,25
+Rio Negro,2003,1,2
+Salta,2003,0,0
+San Juan,2003,0,0
+San Luis,2003,0,0
+Santa Cruz,2003,0,0
+Santa Fe,2003,2,6
+Sgo del Estero,2003,4,10
+T. del Fuego,2003,0,0
+Tucuman,2003,1,2
+Buenos Aires,2004,6,15
+Catamarca,2004,3,8
+Chaco,2004,6,15
+Chubut,2004,3,9
+Ciudad BsAs,2004,1,1
+Cordoba,2004,3,8
+Corrientes,2004,6,13
+Entre Rios,2004,7,22
+Formosa,2004,4,5
+Jujuy,2004,3,5
+La Pampa,2004,0,0
+La Rioja,2004,4,11
+Mendoza,2004,2,3
+Misiones,2004,2,7
+Neuquen,2004,2,9
+Rio Negro,2004,1,5
+Salta,2004,4,6
+San Juan,2004,3,7
+San Luis,2004,4,19
+Santa Cruz,2004,1,3
+Santa Fe,2004,3,6
+Sgo del Estero,2004,4,19
+T. del Fuego,2004,2,3
+Tucuman,2004,0,0
+Buenos Aires,2005,3,5
+Catamarca,2005,3,9
+Chaco,2005,5,15
+Chubut,2005,4,37
+Ciudad BsAs,2005,0,0
+Cordoba,2005,3,9
+Corrientes,2005,4,9
+Entre Rios,2005,4,12
+Formosa,2005,4,10
+Jujuy,2005,3,5
+La Pampa,2005,3,9
+La Rioja,2005,3,10
+Mendoza,2005,3,8
+Misiones,2005,0,0
+Neuquen,2005,4,22
+Rio Negro,2005,3,16
+Salta,2005,3,33
+San Juan,2005,0,0
+San Luis,2005,2,5
+Santa Cruz,2005,0,0
+Santa Fe,2005,6,18
+Sgo del Estero,2005,5,14
+T. del Fuego,2005,5,19.5
+Tucuman,2005,0,0
+Buenos Aires,2006,3,9
+Catamarca,2006,1,5
+Chaco,2006,5,19
+Chubut,2006,0,0
+Ciudad BsAs,2006,2,2
+Cordoba,2006,6,16.200000762939453
+Corrientes,2006,3,5
+Entre Rios,2006,4,11
+Formosa,2006,0,0
+Jujuy,2006,4,14
+La Pampa,2006,0,0
+La Rioja,2006,3,7
+Mendoza,2006,1,3
+Misiones,2006,1,2
+Neuquen,2006,4,21
+Rio Negro,2006,1,2
+Salta,2006,1,4
+San Juan,2006,4,7
+San Luis,2006,2,5
+Santa Cruz,2006,1,1
+Santa Fe,2006,1,1
+Sgo del Estero,2006,0,0
+T. del Fuego,2006,3,13
+Tucuman,2006,1,1
+Buenos Aires,2007,3,9
+Catamarca,2007,4,20
+Chaco,2007,5,18
+Chubut,2007,2,3
+Ciudad BsAs,2007,2,6
+Cordoba,2007,1,4
+Corrientes,2007,6,25
+Entre Rios,2007,3,17
+Formosa,2007,5,12
+Jujuy,2007,4,9
+La Pampa,2007,1,2
+La Rioja,2007,1,2
+Mendoza,2007,3,7
+Misiones,2007,0,0
+Neuquen,2007,3,28
+Rio Negro,2007,2,5
+Salta,2007,3,11
+San Juan,2007,1,2
+San Luis,2007,1,2
+Santa Cruz,2007,6,45
+Santa Fe,2007,1,3
+Sgo del Estero,2007,3,6
+T. del Fuego,2007,3,14
+Tucuman,2007,2,4
+Buenos Aires,2008,3,9
+Catamarca,2008,3,10
+Chaco,2008,1,2
+Chubut,2008,1,1
+Ciudad BsAs,2008,4,13
+Cordoba,2008,2,6
+Corrientes,2008,1,5
+Entre Rios,2008,2,8
+Formosa,2008,3,5
+Jujuy,2008,1,7
+La Pampa,2008,1,4
+La Rioja,2008,0,0
+Mendoza,2008,4,9
+Misiones,2008,0,0
+Neuquen,2008,3,7
+Rio Negro,2008,3,8
+Salta,2008,3,12
+San Juan,2008,2,6
+San Luis,2008,1,4
+Santa Cruz,2008,4,6
+Santa Fe,2008,2,3
+Sgo del Estero,2008,0,0
+T. del Fuego,2008,3,7
+Tucuman,2008,3,6
+Buenos Aires,2009,4,9
+Catamarca,2009,3,9
+Chaco,2009,2,7
+Chubut,2009,1,4
+Ciudad BsAs,2009,4,8
+Cordoba,2009,4,10
+Corrientes,2009,4,16
+Entre Rios,2009,6,13
+Formosa,2009,0,0
+Jujuy,2009,3,9
+La Pampa,2009,2,5
+La Rioja,2009,2,3
+Mendoza,2009,0,0
+Misiones,2009,0,0
+Neuquen,2009,1,4
+Rio Negro,2009,3,38
+Salta,2009,2,3
+San Juan,2009,1,5
+San Luis,2009,1,2
+Santa Cruz,2009,4,12
+Santa Fe,2009,2,5
+Sgo del Estero,2009,1,2
+T. del Fuego,2009,4,10
+Tucuman,2009,0,0
+Buenos Aires,2010,3,6
+Catamarca,2010,2,8
+Chaco,2010,3,6
+Chubut,2010,2,4
+Ciudad BsAs,2010,3,7
+Cordoba,2010,1,1
+Corrientes,2010,4,7
+Entre Rios,2010,4,11
+Formosa,2010,2,4
+Jujuy,2010,2,16
+La Pampa,2010,0,0
+La Rioja,2010,0,0
+Mendoza,2010,0,0
+Misiones,2010,2,5
+Neuquen,2010,3,48
+Rio Negro,2010,1,3
+Salta,2010,0,0
+San Juan,2010,1,1
+San Luis,2010,2,18
+Santa Cruz,2010,1,1
+Santa Fe,2010,3,11
+Sgo del Estero,2010,0,0
+T. del Fuego,2010,1,12
+Tucuman,2010,0,0
+Buenos Aires,2011,3,6
+Catamarca,2011,0,0
+Chaco,2011,2,3
+Chubut,2011,4,8
+Ciudad BsAs,2011,3,7
+Cordoba,2011,0,0
+Corrientes,2011,1,1
+Entre Rios,2011,6,16
+Formosa,2011,0,0
+Jujuy,2011,2,2
+La Pampa,2011,1,3
+La Rioja,2011,0,0
+Mendoza,2011,0,0
+Misiones,2011,7,14
+Neuquen,2011,1,2
+Rio Negro,2011,0,0
+Salta,2011,0,0
+San Juan,2011,0,0
+San Luis,2011,0,0
+Santa Cruz,2011,3,63
+Santa Fe,2011,2,6
+Sgo del Estero,2011,0,0
+T. del Fuego,2011,2,4
+Tucuman,2011,0,0
+Buenos Aires,2012,6,19
+Catamarca,2012,2,17
+Chaco,2012,5,13
+Chubut,2012,1,1
+Ciudad BsAs,2012,2,2
+Cordoba,2012,3,8
+Corrientes,2012,1,1
+Entre Rios,2012,2,7
+Formosa,2012,0,0
+Jujuy,2012,0,0
+La Pampa,2012,2,5
+La Rioja,2012,0,0
+Mendoza,2012,1,2
+Misiones,2012,1,1
+Neuquen,2012,2,3
+Rio Negro,2012,0,0
+Salta,2012,0,0
+San Juan,2012,1,2
+San Luis,2012,0,0
+Santa Cruz,2012,1,2
+Santa Fe,2012,2,1.25
+Sgo del Estero,2012,0,0
+T. del Fuego,2012,1,1
+Tucuman,2012,0,0
+Buenos Aires,2013,4,18
+Catamarca,2013,2,9
+Chaco,2013,4,12
+Chubut,2013,5,78
+Ciudad BsAs,2013,0,0
+Cordoba,2013,3,5
+Corrientes,2013,2,4
+Entre Rios,2013,1,2
+Formosa,2013,0,0
+Jujuy,2013,1,2
+La Pampa,2013,2,4
+La Rioja,2013,0,0
+Mendoza,2013,2,4
+Misiones,2013,1,3
+Neuquen,2013,6,68
+Rio Negro,2013,0,0
+Salta,2013,0,0
+San Juan,2013,1,2
+San Luis,2013,0,0
+Santa Cruz,2013,3,5
+Santa Fe,2013,4,8
+Sgo del Estero,2013,1,2
+T. del Fuego,2013,6,20
+Tucuman,2013,1,2
+Buenos Aires,2014,4,22
+Catamarca,2014,3,18
+Chaco,2014,7,23
+Chubut,2014,2,16
+Ciudad BsAs,2014,3,6
+Cordoba,2014,2,5
+Corrientes,2014,4,15
+Entre Rios,2014,5,11
+Formosa,2014,1,4
+Jujuy,2014,5,21
+La Pampa,2014,3,7
+La Rioja,2014,2,11
+Mendoza,2014,2,9
+Misiones,2014,3,10
+Neuquen,2014,3,23
+Rio Negro,2014,4,10
+Salta,2014,4,16
+San Juan,2014,2,5
+San Luis,2014,0,0
+Santa Cruz,2014,1,5
+Santa Fe,2014,3,8
+Sgo del Estero,2014,2,5
+T. del Fuego,2014,7,21
+Tucuman,2014,2,6

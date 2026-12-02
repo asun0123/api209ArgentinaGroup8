@@ -1,0 +1,14 @@
+{
+  "calibrated_tau": 15,
+  "rounds_per_year": 2,
+  "Pearson_r": 0.7164047056710932,
+  "common_cost_Pearson_r": 0.6088851346375009,
+  "volatility_beta": 0.5297435964479236,
+  "volatility_HC1_p": 0.006190006814494518,
+  "mean_relative_growth_p": 0.2940869636984851,
+  "episode_days_total": 5613.575000762939,
+  "episode_count": 1322,
+  "pooled_episode_days": 4.246274584540801,
+  "episode_days_used": 4.25,
+  "interpretation": "Conditional simulations and auxiliary mechanism evidence, not causal or held-out policy effects."
+}

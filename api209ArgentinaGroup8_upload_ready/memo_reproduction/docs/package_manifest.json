@@ -1,0 +1,635 @@
+{
+  "description": "Final text-file inventory relative to memo_reproduction; this manifest excludes itself.",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 393,
+      "sha256": "7e1ce0ba2464f221edee0d62226fb49fc43de0ab8a73da8325d51f1e205909b7"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 269,
+      "sha256": "a476d4d00e1faf8cb07a54fbe6cb5fd3866775490bad080a1c587f0ec0a85d8c"
+    },
+    {
+      "path": "DATA_SOURCES.md",
+      "bytes": 6153,
+      "sha256": "bd19b452509c33cd79fd06a25c0f632a9eab59b5812393f2c3685577e7a07f93"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7917,
+      "sha256": "4e7cb4ff90f9730eb039d3d758edfe76f3cba49d4cb62c93a774bde90fdd6048"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/README_original.txt",
+      "bytes": 4427,
+      "sha256": "130df5be51c6c7d2c43620ce999640b496ccdd37d6a1ed18a0ad6fd1c61ca0ad"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/Teacher_Career_System_Diagnostics.Rproj",
+      "bytes": 90,
+      "sha256": "e8000f63dbbc6b1262e2779bc424d4c9635674bec85c167b619769c37284656e"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/legal_evidence_ledger.csv",
+      "bytes": 78775,
+      "sha256": "86f9ca89f26dc29ade133bfcbe930f25531746a541d430326fabaca0f4f9749b"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/legal_indicator_dictionary.csv",
+      "bytes": 1302,
+      "sha256": "75b653e8683fbd1fd188ff387ca984fc43fab6db8460b53211312ca072fdcd78"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/legal_review_long.csv",
+      "bytes": 61128,
+      "sha256": "cb9405f4ba273af50435057a72e8e89b47d86305ea7ff72ba3ca2c4b8c62979c"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/legal_source_manifest.csv",
+      "bytes": 3073,
+      "sha256": "d8fda4e95efce1785b524541957cc3c66615164747ce7f6e1767a2a7adfcf5ff"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/pisa_original_labels.csv",
+      "bytes": 1050,
+      "sha256": "ccc952140cabf5db130db3d8b4d749958b8aa6a86dd0a1d853855f7d0b03bd64"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/pisa_source_manifest.csv",
+      "bytes": 201,
+      "sha256": "339d2daafd6208cdf9620cc90c7c60c8130d4f8dfa40b6af61ac262432b1f413"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/ra_import_audit.csv",
+      "bytes": 8836,
+      "sha256": "360af58c0e249eae413ab276d89b139b2d7f70bf04a9c0eca183246ac4dcb7e3"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/ra_province_primary_panel.csv",
+      "bytes": 60428,
+      "sha256": "8c1b877b724f4de2e723fb98179c9799d02e739c6c2be239f35e9e2b0ed51058"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/ra_source_manifest.csv",
+      "bytes": 1837,
+      "sha256": "42642810b4d3fcc161e4e2d22c1d5eb17ea9478790b29417f27f63c9b13ac68d"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/data/reference_sources.csv",
+      "bytes": 829,
+      "sha256": "b6070b3667108c1e78b7abe6969cb06d5542b4d6c143318d7e5adeaeea46280f"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/legal/01_24_jurisdiction_matrix.csv",
+      "bytes": 4915,
+      "sha256": "186926ba9f6b77c2f07836868e29f9b691541f50cf4b333032dbcf362ada00f6"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/legal/02_evidence_coverage.csv",
+      "bytes": 586,
+      "sha256": "a2bd9d15107a09a7dc9174e25c7e353e95024b882cbfa4e60afbcecfbce2a13f"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/legal/03_rules_practice_linkage.csv",
+      "bytes": 1544,
+      "sha256": "d17edcd8472d9dcc925804b15d479c30269390f518c5881b3a5cd6b2be57b5ed"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/legal/04_model_feasibility.csv",
+      "bytes": 674,
+      "sha256": "f38508a96a067f7a00c3cc61c3f72edc7d19143a2412704082298a9492d69b02"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/pisa/01_sample_and_outcomes.csv",
+      "bytes": 253,
+      "sha256": "d4a2734cca67acdbe7a6c59a68d0856168830daed377252e0f02487670349530"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/pisa/02_brr_logit_coefficients.csv",
+      "bytes": 1901,
+      "sha256": "b8da1b23b5c9ab09584f93c23d678d1507cf578d41570ad5d581625c90c05183"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/pisa/03_adjusted_probabilities.csv",
+      "bytes": 3620,
+      "sha256": "cc1ffe7d326f1130eaaecc3eab8ab8f8b5ec25251e606380802a4e788d62abc5"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/pisa/04_validation_by_repeat.csv",
+      "bytes": 5543,
+      "sha256": "28b60be0ee8b4d7c0618750ab60025630da07f79b88df5e51de30b41a92abde6"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/pisa/05_validation_summary.csv",
+      "bytes": 580,
+      "sha256": "3f1b4cb7ee788db7f43baf217c738d6b88e836240a92962815dec5b040db74e1"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/pisa/06_common_sample_evaluation_consequences.csv",
+      "bytes": 765,
+      "sha256": "7c01fa9520f061a7c63f07fdc1cb4398e67855eb67921fdd18d6d48b38b8f20c"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/01_province_primary_panel.csv",
+      "bytes": 60428,
+      "sha256": "8c1b877b724f4de2e723fb98179c9799d02e739c6c2be239f35e9e2b0ed51058"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/02_national_post_trends.csv",
+      "bytes": 1661,
+      "sha256": "249566291f0445fe3fbf027a6176677f293f49724f1eebadf600df244b529b83"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/03_latest_role_inventory.csv",
+      "bytes": 10318,
+      "sha256": "ee93df94395ab9b8591fe40b2e2adfe5c5999ae4b8dce747da03ebf6083edf64"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/04_rolling_year_predictions.csv",
+      "bytes": 70291,
+      "sha256": "333a02c3387b666b6267b5ac8ee66c9f4a07573aaca176da1567cb610ae11185"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/05_rolling_year_validation.csv",
+      "bytes": 562,
+      "sha256": "d7febfb078f1b900bfa93a286b56cba1f38dbc0c0e2e22cd324b46b16dc00a73"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/06_validation_by_test_year.csv",
+      "bytes": 2784,
+      "sha256": "6d3adb6dbe780ced6568986363a1ab0aa80389f0d3483302a67e24b903d1f854"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/07_interim_share_2026_projection.csv",
+      "bytes": 2337,
+      "sha256": "16dedc6a038eae8205fff1d757bc401f537e9b429c9f272ad045c82d2c12f62e"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/07_vacancy_share_2026_projection.csv",
+      "bytes": 2423,
+      "sha256": "8ce851a7761993ba9dc517d0f8bb0e4f3f779bcfb0cfd7c77632650da3c083bc"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/08_province_cluster_coefficients.csv",
+      "bytes": 6390,
+      "sha256": "c1bd057230ced04bcfac73b1d379690bcbeb28c97d0b5008349018df381876e1"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/09_equal_province_validation.csv",
+      "bytes": 561,
+      "sha256": "34b8d17bead8b3d132222db9370477ae363205c6750a0b4d4c3776a8c93c3ba1"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/outputs/ra/10_independent_wide_crosscheck.csv",
+      "bytes": 128,
+      "sha256": "85adeb5e615dafd5efc955f46941aa5fd5ba1eb0f99bbb1b1e3e1ac575863aa2"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/run_analysis.R",
+      "bytes": 775,
+      "sha256": "b5b9ba18a1b956f4ad3b646fbad65b700a598b2bd2d6328522e31a5ba2151ca9"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/01_ra_prepare.R",
+      "bytes": 5303,
+      "sha256": "39c752da5f57ab82e697d2aea63bc2ebbe9af4a5af8ef6da5913e3354cd6d5b6"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/02_ra_forecast.R",
+      "bytes": 5011,
+      "sha256": "d80a2b9883d881d7216b752636da432ff438ce276b4cbe96700a248a3584e1d5"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/03_pisa_prepare.R",
+      "bytes": 3080,
+      "sha256": "7b672e169dc80e4dcaf946f1ae8eb199f9f7183a29909412501d87995b32a90c"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/04_pisa_models.R",
+      "bytes": 4531,
+      "sha256": "6d746ea812bb5de7ee8172812540d5be457da24bd8ce6dcb26e8ec2c98533b4e"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/05_legal_diagnostics.R",
+      "bytes": 4594,
+      "sha256": "fd38a8df31a8c6d4ac98608d2e0dbe7ebc266834344c3a738eee0c7ef787c5ec"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/06_verify.R",
+      "bytes": 2133,
+      "sha256": "b37b3eaa6eb543b444cd4b9bc357c8c774b92b793ea3c2c40cb125857b588a29"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/build_legal_review.py",
+      "bytes": 9473,
+      "sha256": "3759bd93322332254ed70a08ac4d682a1720776c062f7dd627c1ee8a982069bf"
+    },
+    {
+      "path": "Teacher_Career_System_Diagnostics/scripts/pisa_helpers.R",
+      "bytes": 4817,
+      "sha256": "1d7a1a297d40f1a2d7e76f1a1b9ceea591aed8f59ed67540e661442065d3c3a3"
+    },
+    {
+      "path": "Training_Gap_Logit/README_original.md",
+      "bytes": 5299,
+      "sha256": "e7b4dacfca9ab3fb3947c6d192d43429573668ac6efebbb94f1208396f118878"
+    },
+    {
+      "path": "Training_Gap_Logit/Teacher_Training_Gap.Rproj",
+      "bytes": 190,
+      "sha256": "826f654e0d0eee1ede4be6707d554e549d37d39cead057600e57ab3e11acccb4"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/00_sample_flow.csv",
+      "bytes": 301,
+      "sha256": "898f047e533f40f20f5fde79b07d7c7a2b20c13d9bb7ef26ae3c3000700de6e5"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/01_missingness.csv",
+      "bytes": 278,
+      "sha256": "a27753b3a1ca02aba21ce4d719d618a31f80f2221374fbc3389ece4653123287"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/02_logit_all_coefficients.csv",
+      "bytes": 5488,
+      "sha256": "aad891172aab08961e48c27b0edddbd70e8b97158ab73cb9ab4f1061c741ed31"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/03_logit_key_coefficients.csv",
+      "bytes": 2601,
+      "sha256": "203ecc4575b612ee180dae44ab4e79e2021d8941d4ec6d1186673edc33306ede"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/04_adjusted_probabilities.csv",
+      "bytes": 3276,
+      "sha256": "2ec6e086f5a0d63eb0831efe10bc2accf8ed16f770107b35552abb594d0c00c5"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/05_group_descriptives.csv",
+      "bytes": 2554,
+      "sha256": "249951bac8fac7113afd7b9133ca3797e3bd997ca11f6479d3d8ee30186e16b9"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/06_cross_validation.csv",
+      "bytes": 310,
+      "sha256": "07677e776067a44b1391005129fa25ef3437e4d094b80af372afa4ccc46c9ed4"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/07_oof_calibration.csv",
+      "bytes": 466,
+      "sha256": "36a4ded5491662a66f820665dbe9016a3c1ee96415e13b13fc96edd37e245811"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/08_sensitivity_coefficients.csv",
+      "bytes": 14686,
+      "sha256": "4bdfb194514ef929c00c625cb16d243ff987a32673450deb66b65cc74133019b"
+    },
+    {
+      "path": "Training_Gap_Logit/outputs/09_sensitivity_samples.csv",
+      "bytes": 347,
+      "sha256": "f84004380418e006c51bddb1781af44b03f85170c9a680bee0b74b0d135a5c79"
+    },
+    {
+      "path": "Training_Gap_Logit/run_analysis.R",
+      "bytes": 429,
+      "sha256": "500056354dce97f87617c4086676c90312a1f9f580ad91bdbeffed166827f699"
+    },
+    {
+      "path": "Training_Gap_Logit/scripts/01_training_gap_logit.R",
+      "bytes": 18716,
+      "sha256": "4ece9067b0403b504aeabaf5e69a87ec2181207399ca9f3d50d4de3ae148fbe2"
+    },
+    {
+      "path": "Training_Motivation_Logit/README_original.md",
+      "bytes": 8703,
+      "sha256": "80b66b23b17ff8afcfe943115016aa08e836a8224e790b38d7c94535b7d46a12"
+    },
+    {
+      "path": "Training_Motivation_Logit/Training_Motivation_Logit.Rproj",
+      "bytes": 190,
+      "sha256": "826f654e0d0eee1ede4be6707d554e549d37d39cead057600e57ab3e11acccb4"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/00_sample_flow.csv",
+      "bytes": 371,
+      "sha256": "2c6671d0775d6292fb1454734104e861ba0cc186fa71fc2201d44bdfcb201f08"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/01_response_audit.csv",
+      "bytes": 277,
+      "sha256": "10fd881c57efcf7fd3d3de8f064dec32fb938c9fe0188da109968f9b236f1a75"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/02_missingness.csv",
+      "bytes": 324,
+      "sha256": "7e1fc9819ce77599bd3e8b9d665a6ada94f0a2ee58a5900aada993453d721897"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/03_observed_motivation_prevalence.csv",
+      "bytes": 827,
+      "sha256": "2e813ecc66466d6fd69197daba50543b1c7c815d0f2e8a54505cc2cebae52d7a"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/04_motivation_overlap.csv",
+      "bytes": 377,
+      "sha256": "8dc913fcbd9905d34f347727cf2a0faaa30855d450940e77d220f41bcdcf8c06"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/05_all_logit_coefficients.csv",
+      "bytes": 18730,
+      "sha256": "704cff250a74f8bc0d79c17ef1cf7ef0fffa6e38cd0b846f77b639ba522e808d"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/06_key_logit_coefficients.csv",
+      "bytes": 8701,
+      "sha256": "4df1cdc67482d00d80d96749bcf5cd3c2bfbaf9ecc8ce91717787a4c98cb337f"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/07_adjusted_probabilities.csv",
+      "bytes": 10846,
+      "sha256": "74483c551e11cb59ca8bb6af25b4646ee4ddab8b0d1736d7fffe1a1007ec024e"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/08_cross_validation.csv",
+      "bytes": 915,
+      "sha256": "92bdcfd7e1de63be93ab134d387cbcfc811f11015798e540d7633c2fcd853403"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/09_oof_calibration.csv",
+      "bytes": 1884,
+      "sha256": "781621c6160d263a8c3b2fb1a17d304509730f6059223dadaef7828b2f745c48"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/10_observed_group_rates.csv",
+      "bytes": 8400,
+      "sha256": "88d450eb0dff570d0136dcfe7ea83dbd34f12dc9e4fa9f46c5dda13337662063"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/11_points_sensitivity_coefficients.csv",
+      "bytes": 14898,
+      "sha256": "b892eabf93560ff20caf0a8904d33b209000602f4f0caf9339d3612a4f2255f8"
+    },
+    {
+      "path": "Training_Motivation_Logit/outputs/12_sensitivity_samples.csv",
+      "bytes": 362,
+      "sha256": "6cabb6b07157445c39a9709f47f56d694c97df8304c7ecb2456d60ee400a695e"
+    },
+    {
+      "path": "Training_Motivation_Logit/run_analysis.R",
+      "bytes": 389,
+      "sha256": "7ef73af59c54c85555d9f42c046632eabca4982b7187c7f07cb14227ef6b2635"
+    },
+    {
+      "path": "Training_Motivation_Logit/scripts/01_motivation_logit.R",
+      "bytes": 9873,
+      "sha256": "c01961244ebd2b9d1bd63619d110e4c51b1b7e6bc4ff9b66d4f1772e6f2a18c1"
+    },
+    {
+      "path": "Training_Motivation_Logit/scripts/02_plots_and_report.R",
+      "bytes": 11110,
+      "sha256": "68b0ed128053d62f8e7d237ee6d7f77f656413c9487d9fa54a22b9890df269f2"
+    },
+    {
+      "path": "Training_Motivation_Logit/scripts/model_helpers.R",
+      "bytes": 3374,
+      "sha256": "6e98a4d3366bdd5da8dac7b0dc4a55f8066d8adb6138f9c3bfd5c8b7a5dd2056"
+    },
+    {
+      "path": "api209ArgentinaGroup8.Rproj",
+      "bytes": 187,
+      "sha256": "c58c21c3296caafe3105d3fce3f1a1bb45f8b460e32fd137ebf5a9b2eef7d51a"
+    },
+    {
+      "path": "docs/MEMO_CODE_MAP.md",
+      "bytes": 4094,
+      "sha256": "6a0d61456f502a7f13527efb207d495e95ec936af10a9562f2705d748ba6f010"
+    },
+    {
+      "path": "docs/METHODS_AND_LIMITS.md",
+      "bytes": 3994,
+      "sha256": "2ff831968ab70949670c1b1690a515820a51659c46c16f7bd3ac9a10630d62b6"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 2904,
+      "sha256": "052a1d6cdc355203fb015e487415190eb08b51f115bda4d4c7a608b1b5b38c4b"
+    },
+    {
+      "path": "docs/source_manifest.json",
+      "bytes": 25221,
+      "sha256": "cbb9506756acd46a0c9cca453cf64ad335182f275c031c891abeef802935fd6f"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 237,
+      "sha256": "899f9d8d0d4cd4d9e7c3ab343b2a4b8bba0b6ee950019d78932aa724600985d6"
+    },
+    {
+      "path": "scripts/check_r_syntax.R",
+      "bytes": 277,
+      "sha256": "a813c99ef37c94b9ae1006307f63882c4a7a53e0a8a7bd7f7b16fc2e466467f0"
+    },
+    {
+      "path": "scripts/reproduce_descriptives.R",
+      "bytes": 1625,
+      "sha256": "a10ae907182a48439d82d28fb116809f6e6d0dc039437713bb2a16d28bda4dd8"
+    },
+    {
+      "path": "scripts/validate_submission.py",
+      "bytes": 3103,
+      "sha256": "772206477e7c8891bbab91ef49e75f71ba49a50e71bcebe825380a1f1bfb2de3"
+    },
+    {
+      "path": "strikes_branch/analysis/01_build_dataset.py",
+      "bytes": 3015,
+      "sha256": "92adc24ccdbb65685b05a6bfff7341e82e5ac184255d82f3b25ade478d56a3dd"
+    },
+    {
+      "path": "strikes_branch/analysis/02_joint_tests_cv.py",
+      "bytes": 7041,
+      "sha256": "54170befd16ff4edbf3696a8e9ad478da7b662f3659c814b935052c3f3a222e8"
+    },
+    {
+      "path": "strikes_branch/analysis/03_robustness.py",
+      "bytes": 2584,
+      "sha256": "a289166a2b8c0b3ec40b12ba06f2061548aa3b2d224127598506629a08ee1006"
+    },
+    {
+      "path": "strikes_branch/analysis/04_nash_model.py",
+      "bytes": 8821,
+      "sha256": "fb56c42b46198123388c6ee7b013888099a0628197762fcc9a7878d6881191ac"
+    },
+    {
+      "path": "strikes_branch/analysis/05_tables.py",
+      "bytes": 4968,
+      "sha256": "db87287c58fa15b5f2bbc99897f2a196f846ab315cec6a74a333bb62b0948e09"
+    },
+    {
+      "path": "strikes_branch/analysis/06_stability.py",
+      "bytes": 4371,
+      "sha256": "1e4755467515d25f18bc92896872a814d417d316042a6e2ed64e5f065abd50d5"
+    },
+    {
+      "path": "strikes_branch/analysis/RESULTS.md",
+      "bytes": 4331,
+      "sha256": "dbec5cd46c6fc2be787f1b65fa3d78db8890f956c38dc6d698cd4f0012abe86b"
+    },
+    {
+      "path": "strikes_branch/analysis/RESULTS_NASH.md",
+      "bytes": 5671,
+      "sha256": "1070e02bbdc88d828797eeab16587f81e151062c7f101347a2b9382d67d4fc48"
+    },
+    {
+      "path": "strikes_branch/analysis/nash_province_panel.csv",
+      "bytes": 4188,
+      "sha256": "692aea14d94d7836f524981e24101c6ac5cf63356f698030a7dd90d8e73424b9"
+    },
+    {
+      "path": "strikes_branch/analysis/results_math.txt",
+      "bytes": 1702,
+      "sha256": "082383e07c4b1b97129dfe153cabe62d69e037910d7c06e3bbda3dda7eae057e"
+    },
+    {
+      "path": "strikes_branch/analysis/results_nash.txt",
+      "bytes": 1595,
+      "sha256": "310e4558446ba3c8a3b3729a0a94077881760822f38ccee852ec83ac31dfdf50"
+    },
+    {
+      "path": "strikes_branch/analysis/results_stability.txt",
+      "bytes": 1488,
+      "sha256": "3cabe88aa8e6977eb47842cbb996e24ba76367dbe0389b93127fde52fddfaffb"
+    },
+    {
+      "path": "strikes_branch/analysis/tables.md",
+      "bytes": 4559,
+      "sha256": "66ba3ab0cbfd6b8ebc12300f4323fa2c67eaebd9deeeaeb6d3a63560d89beb07"
+    },
+    {
+      "path": "strikes_branch/data/cpi_nacional.csv",
+      "bytes": 2465,
+      "sha256": "c5b8fe8cbca0eafcc0c85a2660b50cdd090c566d7c8f4426cb7992624d132f3b"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/DECK_FACT_SHEET.md",
+      "bytes": 7882,
+      "sha256": "fa90bb334a51241ee2954e25fda31dfe17350fd5fcc9baadfb6b64217588cbba"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/README.md",
+      "bytes": 15458,
+      "sha256": "8941cf4a5031ff1e60bfe3624d9a8752feb988db28eacc636c9029a4e6e36a82"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/build_tree_inputs.py",
+      "bytes": 4586,
+      "sha256": "d18df2632bc8d5f12beffbff830fd4ec40c0821ffc1e00ff3df6955ac4b18835"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/data/strike_episode_province_year_inputs.csv",
+      "bytes": 14394,
+      "sha256": "a615714af98433ecf40f7cc7af3ffd23f457967081be1c5e75f2786c59d2f5de"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/data/volatility_province_year_inputs.csv",
+      "bytes": 26294,
+      "sha256": "85a6a473fe691489582c2544b480676d52ede5fd432509433c5d26c05cad114b"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/estimate_structural.py",
+      "bytes": 8726,
+      "sha256": "76abe8bebe0b38808a7c4a9c9997d2e6cbe769d08e33ce042d3bf852bc31dbe4"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/game_tree.py",
+      "bytes": 4001,
+      "sha256": "ec215c3de22f2d3f4fa0166983e923a3d800707b497c078f67cab0a7b359a56d"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/model.py",
+      "bytes": 7704,
+      "sha256": "0a2a5f53147973b0ee4424d190881ec1d6a981592d987107748ee95489aa6def"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/memo_episode_based_scenarios.csv",
+      "bytes": 252,
+      "sha256": "c1bf9d332b9106cce58f2e78e75b81d1a626dce8a8294ee5b17a46be39e3ed38"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/memo_reproduction_summary.json",
+      "bytes": 527,
+      "sha256": "74322ebc9f122fe22e5778766ee4ee4691cbea48a718a7c70b4f6b306928f19a"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/memo_volatility_HC1.csv",
+      "bytes": 278,
+      "sha256": "fb855a30b6b698fb6143e08d746c892bc5a9c17bc91eaaf4f0fc507d571078f5"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/results.csv",
+      "bytes": 3369,
+      "sha256": "c87ffb88a6d18b8d89b8a4db20911566896e7462536a7b9b517df303a0eb66c0"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/results_tree.csv",
+      "bytes": 2244,
+      "sha256": "64b191b1be878efb5e460e258ddb1c00306fa8f9f7f0173cdbff55d02b15736e"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/structural_panel.csv",
+      "bytes": 12318,
+      "sha256": "72652f3fce37a1513adb616fa3c696aee5bb09c6b2097faedb18a81e44a99b57"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/structural_params.csv",
+      "bytes": 61,
+      "sha256": "31a48a748e1917c0c9959a44cec9d6ea42baed2d248d2254176555d1cb69b660"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/output/volatility_cross_section_verified.csv",
+      "bytes": 2715,
+      "sha256": "9c19ff19982ecefa6580e9a1d9e826b3aec4192e4ac40ce82d4ec3ebb3d1290c"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/prepare_memo_aggregates.py",
+      "bytes": 1249,
+      "sha256": "484f803c25828aed67e6272e74a5b355d2c3be6285b4e6a148dcca4770e3f4bf"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/province_inputs.csv",
+      "bytes": 1618,
+      "sha256": "010bcc16adfe7dc268edcd2566751b0bfb37f1b5d941a25724e3c122772a7b78"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/reproduce_memo.py",
+      "bytes": 4452,
+      "sha256": "9f02e82258d4a78ec388f942131115466d93a1c61f2cbe07561698eaa1027dde"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/run_model.py",
+      "bytes": 8511,
+      "sha256": "6a463661dcc81cb387506743981045508b7b737b557666468fb138eaf8c2841f"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/run_tree.py",
+      "bytes": 11804,
+      "sha256": "ec4a58283d9ff2f292cec9ccb0db180119f32cdaaf3f0e090f14efc0a6d78fac"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/test_distrust.py",
+      "bytes": 4114,
+      "sha256": "045cd9b249d66fd2f284d917c66ed4d255e2cefa4537ceb0ae115df393bbefd4"
+    },
+    {
+      "path": "strikes_branch/nash_bargaining/tree_inputs.csv",
+      "bytes": 3278,
+      "sha256": "812b03e72ea6ae34aac377b492519499dac635fd31ef023e1c3b8def6789bd7c"
+    }
+  ]
+}

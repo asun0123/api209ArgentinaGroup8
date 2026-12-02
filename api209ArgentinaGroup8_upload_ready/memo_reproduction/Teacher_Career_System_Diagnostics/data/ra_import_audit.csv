@@ -1,0 +1,361 @@
+"year","provincia","source_rows","invalid_rows"
+2011,"Mendoza",4169,0
+2011,"Santa Fe",6469,0
+2011,"Chaco",4283,0
+2011,"Buenos Aires",21598,0
+2011,"Santiago del Estero",3958,0
+2011,"Córdoba",7804,0
+2011,"Misiones",2902,0
+2011,"Jujuy",2996,0
+2011,"Tucumán",5620,0
+2011,"Ciudad de Buenos Aires",6567,0
+2011,"Chubut",1779,0
+2011,"La Rioja",1523,0
+2011,"Entre Ríos",5078,0
+2011,"Salta",4780,0
+2011,"Corrientes",3558,0
+2011,"Neuquén",2433,0
+2011,"Santa Cruz",924,0
+2011,"Catamarca",2564,0
+2011,"San Luis",1516,0
+2011,"La Pampa",1558,0
+2011,"Formosa",2790,0
+2011,"Río Negro",2725,0
+2011,"Tierra del Fuego",309,0
+2011,"San Juan",2106,0
+2012,"Mendoza",4889,0
+2012,"Santa Fe",6368,0
+2012,"Chaco",4629,0
+2012,"Buenos Aires",25117,0
+2012,"Santiago del Estero",4426,0
+2012,"Córdoba",8206,0
+2012,"Misiones",2853,0
+2012,"Jujuy",3036,0
+2012,"Tucumán",5624,0
+2012,"Ciudad de Buenos Aires",6094,0
+2012,"Chubut",1892,0
+2012,"La Rioja",1663,0
+2012,"Entre Ríos",5280,0
+2012,"Salta",4986,0
+2012,"Corrientes",3558,0
+2012,"Neuquén",2530,0
+2012,"Santa Cruz",930,0
+2012,"Catamarca",2610,0
+2012,"San Luis",1565,0
+2012,"La Pampa",1607,0
+2012,"Formosa",2790,0
+2012,"Río Negro",2897,0
+2012,"Tierra del Fuego",336,0
+2012,"San Juan",2183,0
+2013,"Mendoza",5326,0
+2013,"Santa Fe",6545,0
+2013,"Chaco",4513,0
+2013,"Buenos Aires",25174,0
+2013,"Santiago del Estero",4504,0
+2013,"Córdoba",8341,0
+2013,"Misiones",2641,0
+2013,"Jujuy",3016,0
+2013,"Tucumán",5836,0
+2013,"Ciudad de Buenos Aires",6146,0
+2013,"Chubut",1921,0
+2013,"La Rioja",1682,0
+2013,"Entre Ríos",5377,0
+2013,"Salta",5056,0
+2013,"Corrientes",3578,0
+2013,"Neuquén",2573,0
+2013,"Santa Cruz",1063,0
+2013,"Catamarca",2572,0
+2013,"San Luis",1608,0
+2013,"La Pampa",1634,0
+2013,"Formosa",2828,0
+2013,"Río Negro",2940,0
+2013,"Tierra del Fuego",339,0
+2013,"San Juan",2234,0
+2014,"Mendoza",4877,0
+2014,"Santa Fe",6608,0
+2014,"Buenos Aires",24931,0
+2014,"Santiago del Estero",4317,0
+2014,"Córdoba",8300,0
+2014,"Misiones",2776,0
+2014,"Jujuy",2957,0
+2014,"Tucumán",5931,0
+2014,"Ciudad de Buenos Aires",5722,0
+2014,"Chubut",1984,0
+2014,"La Rioja",1664,0
+2014,"Entre Ríos",5405,0
+2014,"Salta",5184,0
+2014,"Corrientes",3553,0
+2014,"Chaco",4758,0
+2014,"Neuquén",2651,0
+2014,"Santa Cruz",1034,0
+2014,"Catamarca",2757,0
+2014,"San Luis",1652,0
+2014,"La Pampa",1706,0
+2014,"Formosa",2843,0
+2014,"Río Negro",3105,0
+2014,"Tierra del Fuego",339,0
+2014,"San Juan",2319,0
+2015,"Mendoza",4678,0
+2015,"Santa Fe",6740,0
+2015,"Buenos Aires",25284,0
+2015,"Santiago del Estero",4341,0
+2015,"Córdoba",8579,0
+2015,"Misiones",2860,0
+2015,"Jujuy",3049,0
+2015,"Tucumán",6062,0
+2015,"Ciudad de Buenos Aires",6129,0
+2015,"Chubut",2031,0
+2015,"La Rioja",1693,0
+2015,"Entre Ríos",5484,0
+2015,"Salta",5513,0
+2015,"Corrientes",3596,0
+2015,"Chaco",4764,0
+2015,"Neuquén",2711,0
+2015,"Santa Cruz",1050,0
+2015,"Catamarca",2850,0
+2015,"San Luis",1655,0
+2015,"La Pampa",1707,0
+2015,"Formosa",2836,0
+2015,"Río Negro",3339,0
+2015,"Tierra del Fuego",362,0
+2015,"San Juan",2366,0
+2016,"Mendoza",4666,0
+2016,"Santa Fe",6738,0
+2016,"Buenos Aires",25443,0
+2016,"Santiago del Estero",4425,0
+2016,"Córdoba",7970,0
+2016,"Misiones",2958,0
+2016,"Jujuy",3019,0
+2016,"Tucumán",6065,0
+2016,"Ciudad de Buenos Aires",6382,0
+2016,"Chubut",2082,0
+2016,"La Rioja",1701,0
+2016,"Entre Ríos",5576,0
+2016,"Salta",5650,0
+2016,"Corrientes",3661,0
+2016,"Chaco",4833,0
+2016,"Neuquén",2772,0
+2016,"Santa Cruz",1062,0
+2016,"Catamarca",2938,0
+2016,"San Luis",1695,0
+2016,"La Pampa",1719,0
+2016,"Formosa",2855,0
+2016,"Río Negro",3384,0
+2016,"Tierra del Fuego",353,0
+2016,"San Juan",2475,0
+2017,"Mendoza",4925,0
+2017,"Santa Fe",6759,0
+2017,"Chaco",4753,0
+2017,"Buenos Aires",25625,0
+2017,"Santiago del Estero",4519,0
+2017,"Córdoba",8023,0
+2017,"Misiones",3006,0
+2017,"Jujuy",3075,0
+2017,"Tucumán",6103,0
+2017,"Ciudad de Buenos Aires",6556,0
+2017,"Chubut",2135,0
+2017,"La Rioja",1741,0
+2017,"Entre Ríos",5454,0
+2017,"Salta",5806,0
+2017,"Corrientes",3694,0
+2017,"Neuquén",2814,0
+2017,"Santa Cruz",1093,0
+2017,"Catamarca",2985,0
+2017,"San Luis",1751,0
+2017,"La Pampa",1741,0
+2017,"Formosa",2832,0
+2017,"Río Negro",3082,0
+2017,"Tierra del Fuego",365,0
+2017,"San Juan",2583,0
+2018,"Mendoza",5464,0
+2018,"Santa Fe",6682,0
+2018,"Chaco",4674,0
+2018,"Buenos Aires",25077,0
+2018,"Santiago del Estero",4618,0
+2018,"Córdoba",7707,0
+2018,"Misiones",2877,0
+2018,"Jujuy",3112,0
+2018,"Tucumán",6109,0
+2018,"Ciudad de Buenos Aires",6813,0
+2018,"Chubut",2151,0
+2018,"La Rioja",1718,0
+2018,"Entre Ríos",5691,0
+2018,"Salta",5864,0
+2018,"Corrientes",3678,0
+2018,"Neuquén",2923,0
+2018,"Santa Cruz",1007,0
+2018,"Catamarca",3097,0
+2018,"San Luis",1856,0
+2018,"La Pampa",1683,0
+2018,"Formosa",2874,0
+2018,"Río Negro",3159,0
+2018,"Tierra del Fuego",355,0
+2018,"San Juan",2664,0
+2019,"Mendoza",5708,0
+2019,"Santa Fe",6668,0
+2019,"Chaco",4534,0
+2019,"Buenos Aires",25545,0
+2019,"Santiago del Estero",4515,0
+2019,"Tucumán",6230,0
+2019,"Córdoba",7139,0
+2019,"Misiones",4181,0
+2019,"Jujuy",3048,0
+2019,"Ciudad de Buenos Aires",6915,0
+2019,"Chubut",2157,0
+2019,"La Rioja",1776,0
+2019,"Entre Ríos",5851,0
+2019,"Salta",5955,0
+2019,"Corrientes",3675,0
+2019,"Neuquén",2946,0
+2019,"Santa Cruz",1035,0
+2019,"Catamarca",3233,0
+2019,"San Luis",1942,0
+2019,"La Pampa",1733,0
+2019,"Formosa",2883,0
+2019,"Río Negro",2946,0
+2019,"Tierra del Fuego",381,0
+2019,"San Juan",2817,0
+2020,"Mendoza",5757,0
+2020,"Santa Fe",6802,0
+2020,"Chaco",4681,0
+2020,"Buenos Aires",25335,0
+2020,"Santiago del Estero",4483,0
+2020,"Tucumán",6321,0
+2020,"Córdoba",7220,0
+2020,"Misiones",2950,0
+2020,"Jujuy",3099,0
+2020,"Ciudad de Buenos Aires",6916,0
+2020,"Chubut",2168,0
+2020,"La Rioja",1797,0
+2020,"Entre Ríos",5891,0
+2020,"Salta",5694,0
+2020,"Corrientes",3668,0
+2020,"Neuquén",2978,0
+2020,"Santa Cruz",1016,0
+2020,"Catamarca",3265,0
+2020,"San Luis",1943,0
+2020,"La Pampa",1730,0
+2020,"Formosa",2871,0
+2020,"Río Negro",3025,0
+2020,"Tierra del Fuego",399,0
+2020,"San Juan",2774,0
+2021,"Mendoza",5410,0
+2021,"Santa Fe",7112,0
+2021,"Chaco",4890,0
+2021,"Buenos Aires",25034,0
+2021,"Santiago del Estero",4466,0
+2021,"Tucumán",6308,0
+2021,"Córdoba",7139,0
+2021,"Misiones",2839,0
+2021,"Jujuy",3181,0
+2021,"Ciudad de Buenos Aires",7083,0
+2021,"Chubut",2194,0
+2021,"La Rioja",1933,0
+2021,"Entre Ríos",6036,0
+2021,"Salta",5762,0
+2021,"Corrientes",3629,0
+2021,"Neuquén",3009,0
+2021,"Santa Cruz",1028,0
+2021,"Catamarca",3288,0
+2021,"San Luis",1904,0
+2021,"La Pampa",1698,0
+2021,"Formosa",2874,0
+2021,"Río Negro",3032,0
+2021,"Tierra del Fuego",409,0
+2021,"San Juan",2882,0
+2022,"Mendoza",5950,0
+2022,"Santa Fe",6855,0
+2022,"Chaco",4866,0
+2022,"Buenos Aires",26322,0
+2022,"Santiago del Estero",4426,0
+2022,"Tucumán",6321,0
+2022,"Córdoba",7284,0
+2022,"Misiones",2987,0
+2022,"Jujuy",3210,0
+2022,"Ciudad de Buenos Aires",7232,0
+2022,"Chubut",2199,0
+2022,"La Rioja",1980,0
+2022,"Entre Ríos",5946,0
+2022,"Salta",5915,0
+2022,"Corrientes",3641,0
+2022,"Neuquén",3066,0
+2022,"Santa Cruz",1033,0
+2022,"Catamarca",3291,0
+2022,"San Luis",1903,0
+2022,"La Pampa",1670,0
+2022,"Formosa",2837,0
+2022,"Río Negro",3029,0
+2022,"Tierra del Fuego",417,0
+2022,"San Juan",2917,0
+2023,"Mendoza",5163,0
+2023,"Santa Fe",6717,0
+2023,"Chaco",4578,0
+2023,"Buenos Aires",27697,0
+2023,"Santiago del Estero",4297,0
+2023,"Tucumán",6322,0
+2023,"Córdoba",7750,0
+2023,"Misiones",3498,0
+2023,"Jujuy",3338,0
+2023,"Ciudad de Buenos Aires",7200,0
+2023,"Chubut",2228,0
+2023,"La Rioja",1776,0
+2023,"Entre Ríos",6136,0
+2023,"Salta",5901,0
+2023,"Corrientes",3652,0
+2023,"Neuquén",3197,0
+2023,"Santa Cruz",1062,0
+2023,"Catamarca",3393,0
+2023,"San Luis",1989,0
+2023,"La Pampa",1655,0
+2023,"Formosa",2860,0
+2023,"Río Negro",3072,0
+2023,"Tierra del Fuego",423,0
+2023,"San Juan",2927,0
+2024,"Mendoza",4931,0
+2024,"Santa Fe",6745,0
+2024,"Buenos Aires",28012,0
+2024,"Santiago del Estero",4295,0
+2024,"Tucumán",6523,0
+2024,"Córdoba",7508,0
+2024,"Misiones",2818,0
+2024,"Jujuy",3210,0
+2024,"Ciudad de Buenos Aires",7270,0
+2024,"Chubut",2246,0
+2024,"La Rioja",1691,0
+2024,"Entre Ríos",6350,0
+2024,"Salta",5989,0
+2024,"Corrientes",3622,0
+2024,"Chaco",4574,0
+2024,"Neuquén",3304,0
+2024,"Santa Cruz",1047,0
+2024,"Catamarca",3377,0
+2024,"San Luis",2034,0
+2024,"La Pampa",1637,0
+2024,"Formosa",2850,0
+2024,"Río Negro",3116,0
+2024,"Tierra del Fuego",432,0
+2024,"San Juan",2938,0
+2025,"Mendoza",6431,0
+2025,"Santa Fe",7204,0
+2025,"Chaco",4694,0
+2025,"Buenos Aires",28113,0
+2025,"Santiago del Estero",4181,0
+2025,"Tucumán",6581,0
+2025,"Córdoba",7508,0
+2025,"Misiones",3714,0
+2025,"Jujuy",3227,0
+2025,"Ciudad de Buenos Aires",7351,0
+2025,"Chubut",2312,0
+2025,"La Rioja",1786,0
+2025,"Entre Ríos",6405,0
+2025,"Salta",6022,0
+2025,"Corrientes",3690,0
+2025,"Neuquén",3377,0
+2025,"Santa Cruz",1040,0
+2025,"Catamarca",3387,0
+2025,"San Luis",2021,0
+2025,"La Pampa",1644,0
+2025,"Formosa",2740,0
+2025,"Río Negro",3338,0
+2025,"Tierra del Fuego",418,0
+2025,"San Juan",3043,0

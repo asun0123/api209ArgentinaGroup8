@@ -1,0 +1,6 @@
+"item","n"
+"Public: no-training flag AND a selected motive",42
+"Public: recent training AND no-training flag",0
+"Public: selected motive but no affirmative recent topic",576
+"Public: recent training but missing no-training flag",471
+"Eligible: incomplete core covariates",2555

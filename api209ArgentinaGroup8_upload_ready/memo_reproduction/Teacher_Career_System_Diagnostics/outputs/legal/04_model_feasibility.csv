@@ -1,0 +1,5 @@
+"candidate","decision","reason"
+"Cross-province effect of classroom-career rule","Not estimated","No harmonized survey-date binary exposure. Unresolved clauses cannot be coded zero."
+"Causal effect of appraisal rule on promotion","Not estimated","Individual promotions and harmonized rule exposure are unavailable."
+"RA next-year interim/vacancy share","Estimated with rolling-year validation","Province-year aggregates support honest lagged forecasts without stable school-ID assumptions."
+"PISA evaluation-promotion/recognition linkage","Estimated with held-out-school validation","Questionnaire items measure reported consequences and permit within-survey associations."

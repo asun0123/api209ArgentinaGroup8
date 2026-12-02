@@ -1,0 +1,537 @@
+[
+  {
+    "path": "Training_Gap_Logit/Teacher_Training_Gap.Rproj",
+    "source": "Training_Gap_Logit/Teacher_Training_Gap.Rproj",
+    "sha256": "826f654e0d0eee1ede4be6707d554e549d37d39cead057600e57ab3e11acccb4"
+  },
+  {
+    "path": "Training_Gap_Logit/README_original.md",
+    "source": "Training_Gap_Logit/README.md",
+    "sha256": "e7b4dacfca9ab3fb3947c6d192d43429573668ac6efebbb94f1208396f118878"
+  },
+  {
+    "path": "Training_Gap_Logit/run_analysis.R",
+    "source": "Training_Gap_Logit/run_analysis.R",
+    "sha256": "500056354dce97f87617c4086676c90312a1f9f580ad91bdbeffed166827f699"
+  },
+  {
+    "path": "Training_Gap_Logit/scripts/01_training_gap_logit.R",
+    "source": "Training_Gap_Logit/scripts/01_training_gap_logit.R",
+    "sha256": "4ece9067b0403b504aeabaf5e69a87ec2181207399ca9f3d50d4de3ae148fbe2"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/07_oof_calibration.csv",
+    "source": "Training_Gap_Logit/outputs/07_oof_calibration.csv",
+    "sha256": "36a4ded5491662a66f820665dbe9016a3c1ee96415e13b13fc96edd37e245811"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/05_group_descriptives.csv",
+    "source": "Training_Gap_Logit/outputs/05_group_descriptives.csv",
+    "sha256": "249951bac8fac7113afd7b9133ca3797e3bd997ca11f6479d3d8ee30186e16b9"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/03_logit_key_coefficients.csv",
+    "source": "Training_Gap_Logit/outputs/03_logit_key_coefficients.csv",
+    "sha256": "203ecc4575b612ee180dae44ab4e79e2021d8941d4ec6d1186673edc33306ede"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/00_sample_flow.csv",
+    "source": "Training_Gap_Logit/outputs/00_sample_flow.csv",
+    "sha256": "898f047e533f40f20f5fde79b07d7c7a2b20c13d9bb7ef26ae3c3000700de6e5"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/02_logit_all_coefficients.csv",
+    "source": "Training_Gap_Logit/outputs/02_logit_all_coefficients.csv",
+    "sha256": "aad891172aab08961e48c27b0edddbd70e8b97158ab73cb9ab4f1061c741ed31"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/08_sensitivity_coefficients.csv",
+    "source": "Training_Gap_Logit/outputs/08_sensitivity_coefficients.csv",
+    "sha256": "4bdfb194514ef929c00c625cb16d243ff987a32673450deb66b65cc74133019b"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/01_missingness.csv",
+    "source": "Training_Gap_Logit/outputs/01_missingness.csv",
+    "sha256": "a27753b3a1ca02aba21ce4d719d618a31f80f2221374fbc3389ece4653123287"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/04_adjusted_probabilities.csv",
+    "source": "Training_Gap_Logit/outputs/04_adjusted_probabilities.csv",
+    "sha256": "2ec6e086f5a0d63eb0831efe10bc2accf8ed16f770107b35552abb594d0c00c5"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/06_cross_validation.csv",
+    "source": "Training_Gap_Logit/outputs/06_cross_validation.csv",
+    "sha256": "07677e776067a44b1391005129fa25ef3437e4d094b80af372afa4ccc46c9ed4"
+  },
+  {
+    "path": "Training_Gap_Logit/outputs/09_sensitivity_samples.csv",
+    "source": "Training_Gap_Logit/outputs/09_sensitivity_samples.csv",
+    "sha256": "f84004380418e006c51bddb1781af44b03f85170c9a680bee0b74b0d135a5c79"
+  },
+  {
+    "path": "Training_Motivation_Logit/README_original.md",
+    "source": "Training_Motivation_Logit/README.md",
+    "sha256": "80b66b23b17ff8afcfe943115016aa08e836a8224e790b38d7c94535b7d46a12"
+  },
+  {
+    "path": "Training_Motivation_Logit/Training_Motivation_Logit.Rproj",
+    "source": "Training_Motivation_Logit/Training_Motivation_Logit.Rproj",
+    "sha256": "826f654e0d0eee1ede4be6707d554e549d37d39cead057600e57ab3e11acccb4"
+  },
+  {
+    "path": "Training_Motivation_Logit/run_analysis.R",
+    "source": "Training_Motivation_Logit/run_analysis.R",
+    "sha256": "7ef73af59c54c85555d9f42c046632eabca4982b7187c7f07cb14227ef6b2635"
+  },
+  {
+    "path": "Training_Motivation_Logit/scripts/02_plots_and_report.R",
+    "source": "Training_Motivation_Logit/scripts/02_plots_and_report.R",
+    "sha256": "68b0ed128053d62f8e7d237ee6d7f77f656413c9487d9fa54a22b9890df269f2"
+  },
+  {
+    "path": "Training_Motivation_Logit/scripts/01_motivation_logit.R",
+    "source": "Training_Motivation_Logit/scripts/01_motivation_logit.R",
+    "sha256": "c01961244ebd2b9d1bd63619d110e4c51b1b7e6bc4ff9b66d4f1772e6f2a18c1"
+  },
+  {
+    "path": "Training_Motivation_Logit/scripts/model_helpers.R",
+    "source": "Training_Motivation_Logit/scripts/model_helpers.R",
+    "sha256": "6e98a4d3366bdd5da8dac7b0dc4a55f8066d8adb6138f9c3bfd5c8b7a5dd2056"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/05_all_logit_coefficients.csv",
+    "source": "Training_Motivation_Logit/outputs/05_all_logit_coefficients.csv",
+    "sha256": "704cff250a74f8bc0d79c17ef1cf7ef0fffa6e38cd0b846f77b639ba522e808d"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/11_points_sensitivity_coefficients.csv",
+    "source": "Training_Motivation_Logit/outputs/11_points_sensitivity_coefficients.csv",
+    "sha256": "b892eabf93560ff20caf0a8904d33b209000602f4f0caf9339d3612a4f2255f8"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/04_motivation_overlap.csv",
+    "source": "Training_Motivation_Logit/outputs/04_motivation_overlap.csv",
+    "sha256": "8dc913fcbd9905d34f347727cf2a0faaa30855d450940e77d220f41bcdcf8c06"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/00_sample_flow.csv",
+    "source": "Training_Motivation_Logit/outputs/00_sample_flow.csv",
+    "sha256": "2c6671d0775d6292fb1454734104e861ba0cc186fa71fc2201d44bdfcb201f08"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/06_key_logit_coefficients.csv",
+    "source": "Training_Motivation_Logit/outputs/06_key_logit_coefficients.csv",
+    "sha256": "4df1cdc67482d00d80d96749bcf5cd3c2bfbaf9ecc8ce91717787a4c98cb337f"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/09_oof_calibration.csv",
+    "source": "Training_Motivation_Logit/outputs/09_oof_calibration.csv",
+    "sha256": "781621c6160d263a8c3b2fb1a17d304509730f6059223dadaef7828b2f745c48"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/01_response_audit.csv",
+    "source": "Training_Motivation_Logit/outputs/01_response_audit.csv",
+    "sha256": "10fd881c57efcf7fd3d3de8f064dec32fb938c9fe0188da109968f9b236f1a75"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/07_adjusted_probabilities.csv",
+    "source": "Training_Motivation_Logit/outputs/07_adjusted_probabilities.csv",
+    "sha256": "74483c551e11cb59ca8bb6af25b4646ee4ddab8b0d1736d7fffe1a1007ec024e"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/02_missingness.csv",
+    "source": "Training_Motivation_Logit/outputs/02_missingness.csv",
+    "sha256": "7e1fc9819ce77599bd3e8b9d665a6ada94f0a2ee58a5900aada993453d721897"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/08_cross_validation.csv",
+    "source": "Training_Motivation_Logit/outputs/08_cross_validation.csv",
+    "sha256": "92bdcfd7e1de63be93ab134d387cbcfc811f11015798e540d7633c2fcd853403"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/03_observed_motivation_prevalence.csv",
+    "source": "Training_Motivation_Logit/outputs/03_observed_motivation_prevalence.csv",
+    "sha256": "2e813ecc66466d6fd69197daba50543b1c7c815d0f2e8a54505cc2cebae52d7a"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/12_sensitivity_samples.csv",
+    "source": "Training_Motivation_Logit/outputs/12_sensitivity_samples.csv",
+    "sha256": "6cabb6b07157445c39a9709f47f56d694c97df8304c7ecb2456d60ee400a695e"
+  },
+  {
+    "path": "Training_Motivation_Logit/outputs/10_observed_group_rates.csv",
+    "source": "Training_Motivation_Logit/outputs/10_observed_group_rates.csv",
+    "sha256": "88d450eb0dff570d0136dcfe7ea83dbd34f12dc9e4fa9f46c5dda13337662063"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/Teacher_Career_System_Diagnostics.Rproj",
+    "source": "Teacher_Career_System_Diagnostics/Teacher_Career_System_Diagnostics.Rproj",
+    "sha256": "e8000f63dbbc6b1262e2779bc424d4c9635674bec85c167b619769c37284656e"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/README_original.txt",
+    "source": "Teacher_Career_System_Diagnostics/README.txt",
+    "sha256": "130df5be51c6c7d2c43620ce999640b496ccdd37d6a1ed18a0ad6fd1c61ca0ad"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/run_analysis.R",
+    "source": "Teacher_Career_System_Diagnostics/run_analysis.R",
+    "sha256": "ebe6cf168383a1e16bd4c30cc21134e5f6aa0db9512b730699ed1365fc9e225f"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/05_legal_diagnostics.R",
+    "source": "Teacher_Career_System_Diagnostics/scripts/05_legal_diagnostics.R",
+    "sha256": "fd38a8df31a8c6d4ac98608d2e0dbe7ebc266834344c3a738eee0c7ef787c5ec"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/06_verify.R",
+    "source": "Teacher_Career_System_Diagnostics/scripts/06_verify.R",
+    "sha256": "b37b3eaa6eb543b444cd4b9bc357c8c774b92b793ea3c2c40cb125857b588a29"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/03_pisa_prepare.R",
+    "source": "Teacher_Career_System_Diagnostics/scripts/03_pisa_prepare.R",
+    "sha256": "7b672e169dc80e4dcaf946f1ae8eb199f9f7183a29909412501d87995b32a90c"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/01_ra_prepare.R",
+    "source": "Teacher_Career_System_Diagnostics/scripts/01_ra_prepare.R",
+    "sha256": "c0ac042fbb7a7946c06e529184c56bc3c65ba91e596605172583e16c45ce8f91"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/pisa_helpers.R",
+    "source": "Teacher_Career_System_Diagnostics/scripts/pisa_helpers.R",
+    "sha256": "1d7a1a297d40f1a2d7e76f1a1b9ceea591aed8f59ed67540e661442065d3c3a3"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/build_legal_review.py",
+    "source": "Teacher_Career_System_Diagnostics/scripts/build_legal_review.py",
+    "sha256": "3759bd93322332254ed70a08ac4d682a1720776c062f7dd627c1ee8a982069bf"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/02_ra_forecast.R",
+    "source": "Teacher_Career_System_Diagnostics/scripts/02_ra_forecast.R",
+    "sha256": "d80a2b9883d881d7216b752636da432ff438ce276b4cbe96700a248a3584e1d5"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/scripts/04_pisa_models.R",
+    "source": "Teacher_Career_System_Diagnostics/scripts/04_pisa_models.R",
+    "sha256": "6d746ea812bb5de7ee8172812540d5be457da24bd8ce6dcb26e8ec2c98533b4e"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/legal_review_long.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/legal_review_long.csv",
+    "sha256": "2e46d1dc2845a0e144cb0b1f67c2c699cb763777ca03d08bd03e4984db8fe74e"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/ra_source_manifest.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/ra_source_manifest.csv",
+    "sha256": "42642810b4d3fcc161e4e2d22c1d5eb17ea9478790b29417f27f63c9b13ac68d"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/legal_source_manifest.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/legal_source_manifest.csv",
+    "sha256": "a975acdce5e142aba1ce4cfcaeaec3337abf454cabc185a0efedc7ea8d7c9b6d"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/pisa_original_labels.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/pisa_original_labels.csv",
+    "sha256": "ccc952140cabf5db130db3d8b4d749958b8aa6a86dd0a1d853855f7d0b03bd64"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/reference_sources.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/reference_sources.csv",
+    "sha256": "08fad7a5b789837d3a9ee5f58dab3aace2bfdf8ee7a21165820560a80543e215"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/legal_indicator_dictionary.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/legal_indicator_dictionary.csv",
+    "sha256": "37a200d4be4320232edbdb5ac11f423a48781213680a88c172ca24ecfe52824a"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/pisa_source_manifest.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/pisa_source_manifest.csv",
+    "sha256": "339d2daafd6208cdf9620cc90c7c60c8130d4f8dfa40b6af61ac262432b1f413"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/legal_evidence_ledger.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/legal_evidence_ledger.csv",
+    "sha256": "9b68e4ece3f2b3cc29ecabd88dcfcf03ee9febcef347795f4fc5a7149f65d1c4"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/ra_import_audit.csv",
+    "source": "Teacher_Career_System_Diagnostics/data/ra_import_audit.csv",
+    "sha256": "360af58c0e249eae413ab276d89b139b2d7f70bf04a9c0eca183246ac4dcb7e3"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/09_equal_province_validation.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/09_equal_province_validation.csv",
+    "sha256": "34b8d17bead8b3d132222db9370477ae363205c6750a0b4d4c3776a8c93c3ba1"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/01_province_primary_panel.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/01_province_primary_panel.csv",
+    "sha256": "8c1b877b724f4de2e723fb98179c9799d02e739c6c2be239f35e9e2b0ed51058"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/06_validation_by_test_year.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/06_validation_by_test_year.csv",
+    "sha256": "6d3adb6dbe780ced6568986363a1ab0aa80389f0d3483302a67e24b903d1f854"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/04_rolling_year_predictions.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/04_rolling_year_predictions.csv",
+    "sha256": "333a02c3387b666b6267b5ac8ee66c9f4a07573aaca176da1567cb610ae11185"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/07_vacancy_share_2026_projection.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/07_vacancy_share_2026_projection.csv",
+    "sha256": "8ce851a7761993ba9dc517d0f8bb0e4f3f779bcfb0cfd7c77632650da3c083bc"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/03_latest_role_inventory.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/03_latest_role_inventory.csv",
+    "sha256": "ee93df94395ab9b8591fe40b2e2adfe5c5999ae4b8dce747da03ebf6083edf64"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/07_interim_share_2026_projection.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/07_interim_share_2026_projection.csv",
+    "sha256": "16dedc6a038eae8205fff1d757bc401f537e9b429c9f272ad045c82d2c12f62e"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/05_rolling_year_validation.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/05_rolling_year_validation.csv",
+    "sha256": "d7febfb078f1b900bfa93a286b56cba1f38dbc0c0e2e22cd324b46b16dc00a73"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/10_independent_wide_crosscheck.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/10_independent_wide_crosscheck.csv",
+    "sha256": "11608473c0536052b649489689781b7fb2eff0cddd71a2361f6872bf29e7dc5d"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/02_national_post_trends.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/02_national_post_trends.csv",
+    "sha256": "249566291f0445fe3fbf027a6176677f293f49724f1eebadf600df244b529b83"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/ra/08_province_cluster_coefficients.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/08_province_cluster_coefficients.csv",
+    "sha256": "c1bd057230ced04bcfac73b1d379690bcbeb28c97d0b5008349018df381876e1"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/pisa/01_sample_and_outcomes.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/pisa/01_sample_and_outcomes.csv",
+    "sha256": "d4a2734cca67acdbe7a6c59a68d0856168830daed377252e0f02487670349530"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/pisa/02_brr_logit_coefficients.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/pisa/02_brr_logit_coefficients.csv",
+    "sha256": "b8da1b23b5c9ab09584f93c23d678d1507cf578d41570ad5d581625c90c05183"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/pisa/04_validation_by_repeat.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/pisa/04_validation_by_repeat.csv",
+    "sha256": "28b60be0ee8b4d7c0618750ab60025630da07f79b88df5e51de30b41a92abde6"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/pisa/05_validation_summary.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/pisa/05_validation_summary.csv",
+    "sha256": "3f1b4cb7ee788db7f43baf217c738d6b88e836240a92962815dec5b040db74e1"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/pisa/03_adjusted_probabilities.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/pisa/03_adjusted_probabilities.csv",
+    "sha256": "cc1ffe7d326f1130eaaecc3eab8ab8f8b5ec25251e606380802a4e788d62abc5"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/pisa/06_common_sample_evaluation_consequences.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/pisa/06_common_sample_evaluation_consequences.csv",
+    "sha256": "7c01fa9520f061a7c63f07fdc1cb4398e67855eb67921fdd18d6d48b38b8f20c"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/legal/03_rules_practice_linkage.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/legal/03_rules_practice_linkage.csv",
+    "sha256": "d17edcd8472d9dcc925804b15d479c30269390f518c5881b3a5cd6b2be57b5ed"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/legal/04_model_feasibility.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/legal/04_model_feasibility.csv",
+    "sha256": "f38508a96a067f7a00c3cc61c3f72edc7d19143a2412704082298a9492d69b02"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/legal/02_evidence_coverage.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/legal/02_evidence_coverage.csv",
+    "sha256": "a2bd9d15107a09a7dc9174e25c7e353e95024b882cbfa4e60afbcecfbce2a13f"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/outputs/legal/01_24_jurisdiction_matrix.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/legal/01_24_jurisdiction_matrix.csv",
+    "sha256": "186926ba9f6b77c2f07836868e29f9b691541f50cf4b333032dbcf362ada00f6"
+  },
+  {
+    "path": "strikes_branch/analysis/03_robustness.py",
+    "source": "strikes_branch_package/analysis/03_robustness.py",
+    "sha256": "00b653f8b2b7a4a8ca7e80c75fded43fababcfd483d458b3e2d8f019e03fb65b"
+  },
+  {
+    "path": "strikes_branch/analysis/results_stability.txt",
+    "source": "strikes_branch_package/analysis/results_stability.txt",
+    "sha256": "3cabe88aa8e6977eb47842cbb996e24ba76367dbe0389b93127fde52fddfaffb"
+  },
+  {
+    "path": "strikes_branch/analysis/tables.md",
+    "source": "strikes_branch_package/analysis/tables.md",
+    "sha256": "66ba3ab0cbfd6b8ebc12300f4323fa2c67eaebd9deeeaeb6d3a63560d89beb07"
+  },
+  {
+    "path": "strikes_branch/analysis/01_build_dataset.py",
+    "source": "strikes_branch_package/analysis/01_build_dataset.py",
+    "sha256": "e1c3331c19de2ed44bb5655ae042ee12e7355b3179a5c6fd8d3d17ea6c300325"
+  },
+  {
+    "path": "strikes_branch/analysis/results_math.txt",
+    "source": "strikes_branch_package/analysis/results_math.txt",
+    "sha256": "082383e07c4b1b97129dfe153cabe62d69e037910d7c06e3bbda3dda7eae057e"
+  },
+  {
+    "path": "strikes_branch/analysis/05_tables.py",
+    "source": "strikes_branch_package/analysis/05_tables.py",
+    "sha256": "0bf494be4e9292f98ffa678637f6035ecba1c1ca7140430d2b0b28ae7bbc6d4d"
+  },
+  {
+    "path": "strikes_branch/analysis/02_joint_tests_cv.py",
+    "source": "strikes_branch_package/analysis/02_joint_tests_cv.py",
+    "sha256": "bf705a7b726c26d33997de547703fdd255a9179e8338c194737ba8c68c5b9e0e"
+  },
+  {
+    "path": "strikes_branch/analysis/04_nash_model.py",
+    "source": "strikes_branch_package/analysis/04_nash_model.py",
+    "sha256": "7ba1cddef4922367ef78c41443cabd0efe065e12527f196c094cb38b4c397c82"
+  },
+  {
+    "path": "strikes_branch/analysis/RESULTS.md",
+    "source": "strikes_branch_package/analysis/RESULTS.md",
+    "sha256": "dbec5cd46c6fc2be787f1b65fa3d78db8890f956c38dc6d698cd4f0012abe86b"
+  },
+  {
+    "path": "strikes_branch/analysis/RESULTS_NASH.md",
+    "source": "strikes_branch_package/analysis/RESULTS_NASH.md",
+    "sha256": "1070e02bbdc88d828797eeab16587f81e151062c7f101347a2b9382d67d4fc48"
+  },
+  {
+    "path": "strikes_branch/analysis/nash_province_panel.csv",
+    "source": "strikes_branch_package/analysis/nash_province_panel.csv",
+    "sha256": "692aea14d94d7836f524981e24101c6ac5cf63356f698030a7dd90d8e73424b9"
+  },
+  {
+    "path": "strikes_branch/analysis/results_nash.txt",
+    "source": "strikes_branch_package/analysis/results_nash.txt",
+    "sha256": "310e4558446ba3c8a3b3729a0a94077881760822f38ccee852ec83ac31dfdf50"
+  },
+  {
+    "path": "strikes_branch/analysis/06_stability.py",
+    "source": "strikes_branch_package/analysis/06_stability.py",
+    "sha256": "e54762499b52d7c6ff71474898bb9200d0de2a7c4b02bc1ce6da6089376cbfa1"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/tree_inputs.csv",
+    "source": "tree_inputs.csv",
+    "sha256": "812b03e72ea6ae34aac377b492519499dac635fd31ef023e1c3b8def6789bd7c"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/run_model.py",
+    "source": "run_model.py",
+    "sha256": "6a463661dcc81cb387506743981045508b7b737b557666468fb138eaf8c2841f"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/game_tree.py",
+    "source": "game_tree.py",
+    "sha256": "ec215c3de22f2d3f4fa0166983e923a3d800707b497c078f67cab0a7b359a56d"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/DECK_FACT_SHEET.md",
+    "source": "DECK_FACT_SHEET.md",
+    "sha256": "fa90bb334a51241ee2954e25fda31dfe17350fd5fcc9baadfb6b64217588cbba"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/model.py",
+    "source": "model.py",
+    "sha256": "0a2a5f53147973b0ee4424d190881ec1d6a981592d987107748ee95489aa6def"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/README.md",
+    "source": "README.md",
+    "sha256": "8941cf4a5031ff1e60bfe3624d9a8752feb988db28eacc636c9029a4e6e36a82"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/test_distrust.py",
+    "source": "test_distrust.py",
+    "sha256": "045cd9b249d66fd2f284d917c66ed4d255e2cefa4537ceb0ae115df393bbefd4"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/build_tree_inputs.py",
+    "source": "build_tree_inputs.py",
+    "sha256": "d18df2632bc8d5f12beffbff830fd4ec40c0821ffc1e00ff3df6955ac4b18835"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/province_inputs.csv",
+    "source": "province_inputs.csv",
+    "sha256": "010bcc16adfe7dc268edcd2566751b0bfb37f1b5d941a25724e3c122772a7b78"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/run_tree.py",
+    "source": "run_tree.py",
+    "sha256": "ec4a58283d9ff2f292cec9ccb0db180119f32cdaaf3f0e090f14efc0a6d78fac"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/estimate_structural.py",
+    "source": "estimate_structural.py",
+    "sha256": "76abe8bebe0b38808a7c4a9c9997d2e6cbe769d08e33ce042d3bf852bc31dbe4"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/output/structural_params.csv",
+    "source": "structural_params.csv",
+    "sha256": "31a48a748e1917c0c9959a44cec9d6ea42baed2d248d2254176555d1cb69b660"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/output/results_tree.csv",
+    "source": "results_tree.csv",
+    "sha256": "64b191b1be878efb5e460e258ddb1c00306fa8f9f7f0173cdbff55d02b15736e"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/output/results.csv",
+    "source": "results.csv",
+    "sha256": "c87ffb88a6d18b8d89b8a4db20911566896e7462536a7b9b517df303a0eb66c0"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/output/structural_panel.csv",
+    "source": "structural_panel.csv",
+    "sha256": "72652f3fce37a1513adb616fa3c696aee5bb09c6b2097faedb18a81e44a99b57"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/output/volatility_cross_section_verified.csv",
+    "source": "volatility_cross_section_verified.csv",
+    "sha256": "9c19ff19982ecefa6580e9a1d9e826b3aec4192e4ac40ce82d4ec3ebb3d1290c"
+  },
+  {
+    "path": "strikes_branch/data/cpi_nacional.csv",
+    "source": "strikes_branch_package/data/cpi_nacional.csv",
+    "sha256": "67c170320089bad4473d3c74c6573a47d2c139602bd215384e5c696b7a50cd66"
+  },
+  {
+    "path": "Teacher_Career_System_Diagnostics/data/ra_province_primary_panel.csv",
+    "source": "Teacher_Career_System_Diagnostics/outputs/ra/01_province_primary_panel.csv",
+    "sha256": "8c1b877b724f4de2e723fb98179c9799d02e739c6c2be239f35e9e2b0ed51058"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/data/volatility_province_year_inputs.csv",
+    "source": "Supplied strikes_branch.zip: estimate_structural.py::build_panel and fiscal/JW sources",
+    "transformation": "216 province-years; unchanged panel-builder function; CSV numeric precision 17 significant digits"
+  },
+  {
+    "path": "strikes_branch/nash_bargaining/data/strike_episode_province_year_inputs.csv",
+    "source": "Supplied strikes_branch.zip: provincial strike-count and day-loss .dta files, excluding national strikes",
+    "transformation": "Join 768 province-years by province/year; retain episode count and days"
+  }
+]
